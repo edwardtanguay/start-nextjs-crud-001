@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "firstName": "Alice",
+    "lastName": "Johnson",
+    "email": "alice.johnson@example.com",
+    "position": "Senior Developer",
+    "department": "Engineering",
+    "salary": 95000,
+    "startDate": "2022-03-10"
+  },
+  {
+    "id": "2",
+    "firstName": "Bob",
+    "lastName": "Smith",
+    "email": "bob.smith@example.com",
+    "position": "Product Manager",
+    "department": "Product",
+    "salary": 105000,
+    "startDate": "2021-06-01"
+  },
+  {
+    "id": "3",
+    "firstName": "Charlie",
+    "lastName": "Brown",
+    "email": "charlie.brown@example.com",
+    "position": "Designer",
+    "department": "Design",
+    "salary": 75000,
+    "startDate": "2023-01-15"
+  },
+  {
+    "id": "4",
+    "firstName": "Diana",
+    "lastName": "Prince",
+    "email": "diana.prince@example.com",
+    "position": "Marketing Specialist",
+    "department": "Marketing",
+    "salary": 65000,
+    "startDate": "2023-05-20"
+  },
+  {
+    "id": "5",
+    "firstName": "Evan",
+    "lastName": "Wright",
+    "email": "evan.wright@example.com",
+    "position": "DevOps Engineer",
+    "department": "Engineering",
+    "salary": 90000,
+    "startDate": "2022-11-01"
+  },
+  {
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "test@example.com",
+    "position": "Tester",
+    "department": "QA",
+    "salary": 60000,
+    "startDate": "2023-01-01",
+    "id": "861536b7-7e92-42eb-b09d-7a2473f6fd81"
+  }
+]
